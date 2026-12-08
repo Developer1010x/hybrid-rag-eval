@@ -1,0 +1,32 @@
+{"id": "q01", "question": "Why are election timeouts randomized in Raft?", "gold": ["raft-consensus#leader-election"], "style": "lexical"}
+{"id": "q02", "question": "How does a leader bring a follower whose log has diverged back in sync?", "gold": ["raft-consensus#log-replication"], "style": "paraphrase"}
+{"id": "q03", "question": "What stops a newly elected leader from missing data that was already agreed on by the cluster?", "gold": ["raft-consensus#safety-and-membership-changes"], "style": "paraphrase"}
+{"id": "q04", "question": "Can a Bloom filter produce false negatives?", "gold": ["bloom-filters#intro"], "style": "lexical"}
+{"id": "q05", "question": "How many bits per element do I need for roughly a 1% error rate in a set membership sketch?", "gold": ["bloom-filters#choosing-parameters"], "style": "paraphrase"}
+{"id": "q06", "question": "Why can't you simply delete entries from the structure, and what variant allows it?", "gold": ["bloom-filters#how-it-works"], "style": "paraphrase"}
+{"id": "q07", "question": "How do LSM tree storage engines avoid unnecessary disk reads for missing keys?", "gold": ["bloom-filters#uses-in-real-systems"], "style": "lexical"}
+{"id": "q08", "question": "Is slow start really slow? How fast does the window grow?", "gold": ["tcp-congestion-control#slow-start"], "style": "lexical"}
+{"id": "q09", "question": "What happens when a sender receives three duplicate ACKs?", "gold": ["tcp-congestion-control#congestion-avoidance-and-aimd"], "style": "lexical"}
+{"id": "q10", "question": "Which congestion algorithm models bottleneck bandwidth and minimum RTT instead of reacting to loss?", "gold": ["tcp-congestion-control#modern-algorithms"], "style": "lexical"}
+{"id": "q11", "question": "Why does the scheduler think a busy machine is free?", "gold": ["kubernetes-scheduling#filtering-and-scoring"], "style": "paraphrase"}
+{"id": "q12", "question": "How do I keep regular workloads off my GPU nodes?", "gold": ["kubernetes-scheduling#taints-tolerations-and-affinity"], "style": "paraphrase"}
+{"id": "q13", "question": "What does the cluster do when an important pod has nowhere to run because every node is full?", "gold": ["kubernetes-scheduling#priority-and-preemption"], "style": "paraphrase"}
+{"id": "q14", "question": "How can short-lived batch jobs report metrics if they finish before being scraped?", "gold": ["prometheus-monitoring#pull-model-and-service-discovery"], "style": "lexical"}
+{"id": "q15", "question": "What is the difference between a histogram and a summary?", "gold": ["prometheus-monitoring#metric-types"], "style": "lexical"}
+{"id": "q16", "question": "Why did my monitoring server run out of RAM after I tagged metrics with each customer's identifier?", "gold": ["prometheus-monitoring#cardinality"], "style": "paraphrase"}
+{"id": "q17", "question": "Which component groups, silences and routes alerts?", "gold": ["prometheus-monitoring#promql-and-alerting"], "style": "lexical"}
+{"id": "q18", "question": "I removed a huge file in a later Dockerfile step but the image did not get smaller. Why?", "gold": ["container-images#layers-and-union-filesystems"], "style": "paraphrase"}
+{"id": "q19", "question": "How should I order Dockerfile instructions so code edits don't reinstall dependencies?", "gold": ["container-images#build-cache-and-multi-stage-builds"], "style": "paraphrase"}
+{"id": "q20", "question": "Should production deployments reference images by tag or by digest?", "gold": ["container-images#registries-and-tags"], "style": "lexical"}
+{"id": "q21", "question": "How many round trips does a full TLS 1.3 handshake take?", "gold": ["tls-handshake#tls-1-3-handshake-flow"], "style": "lexical"}
+{"id": "q22", "question": "If an attacker steals the server's long-term key next year, can they decrypt traffic they recorded today?", "gold": ["tls-handshake#tls-1-3-handshake-flow"], "style": "paraphrase"}
+{"id": "q23", "question": "How does a browser decide whether to trust a website's certificate?", "gold": ["tls-handshake#certificates-and-the-chain-of-trust"], "style": "paraphrase"}
+{"id": "q24", "question": "What is the risk of sending application data in the very first flight of a resumed connection?", "gold": ["tls-handshake#session-resumption-and-0-rtt"], "style": "paraphrase"}
+{"id": "q25", "question": "What is the fastest kind of storage available to a single GPU thread?", "gold": ["gpu-memory#levels-of-the-hierarchy"], "style": "paraphrase"}
+{"id": "q26", "question": "How does the roofline model decide whether a kernel is memory bound or compute bound?", "gold": ["gpu-memory#coalescing-and-arithmetic-intensity"], "style": "lexical"}
+{"id": "q27", "question": "Why does serving an LLM with longer prompts and bigger batches need more accelerator memory?", "gold": ["gpu-memory#memory-during-inference"], "style": "paraphrase"}
+{"id": "q28", "question": "Why can't plain reference counting free two objects that point at each other?", "gold": ["garbage-collection#reference-counting"], "style": "lexical"}
+{"id": "q29", "question": "What is the observation that most objects die young used for in memory management?", "gold": ["garbage-collection#generational-collection"], "style": "paraphrase"}
+{"id": "q30", "question": "Why should I reduce the time to live on my records before moving a website to a new server?", "gold": ["dns-resolution#caching-and-ttl"], "style": "paraphrase"}
+{"id": "q31", "question": "Why can't an alias record be used at the root of a zone?", "gold": ["dns-resolution#record-types"], "style": "paraphrase"}
+{"id": "q32", "question": "Does DNS over HTTPS prevent cache poisoning?", "gold": ["dns-resolution#security"], "style": "lexical"}

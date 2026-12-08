@@ -1,0 +1,2033 @@
+{
+  "n_questions": 32,
+  "n_chunks": 40,
+  "modes": {
+    "bm25": {
+      "summary": {
+        "recall@1": 0.90625,
+        "recall@3": 0.9375,
+        "recall@5": 1.0,
+        "mrr@10": 0.9291666666666667,
+        "ndcg@10": 0.9039106019593249,
+        "ms": 0.0519765310400544,
+        "ms_p50": 0.0456040033895988
+      },
+      "by_style": {
+        "lexical": {
+          "n": 14,
+          "mrr@10": 1.0,
+          "recall@5": 1.0
+        },
+        "paraphrase": {
+          "n": 18,
+          "mrr@10": 0.874074074074074,
+          "recall@5": 1.0
+        }
+      },
+      "per_question": [
+        {
+          "id": "q01",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 0.10737500269897282,
+          "top": [
+            "raft-consensus::001",
+            "raft-consensus::000",
+            "raft-consensus::003"
+          ]
+        },
+        {
+          "id": "q02",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.9674679834891693,
+          "ms": 0.07049999840091914,
+          "top": [
+            "raft-consensus::002",
+            "raft-consensus::001",
+            "raft-consensus::000"
+          ]
+        },
+        {
+          "id": "q03",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.6131471927654584,
+          "ms": 0.049458001740276814,
+          "top": [
+            "raft-consensus::003",
+            "raft-consensus::000",
+            "kubernetes-scheduling::003"
+          ]
+        },
+        {
+          "id": "q04",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 0.03579100302886218,
+          "top": [
+            "bloom-filters::000",
+            "bloom-filters::001",
+            "bloom-filters::002"
+          ]
+        },
+        {
+          "id": "q05",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 0.05541699647437781,
+          "top": [
+            "bloom-filters::002",
+            "bloom-filters::001",
+            "raft-consensus::003"
+          ]
+        },
+        {
+          "id": "q06",
+          "style": "paraphrase",
+          "recall@1": 0.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 0.3333333333333333,
+          "ndcg@10": 0.3065735963827292,
+          "ms": 0.04108299617655575,
+          "top": [
+            "raft-consensus::002",
+            "raft-consensus::003",
+            "bloom-filters::000"
+          ]
+        },
+        {
+          "id": "q07",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 0.05216600402491167,
+          "top": [
+            "bloom-filters::003",
+            "bloom-filters::002",
+            "tcp-congestion-control::002"
+          ]
+        },
+        {
+          "id": "q08",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 0.042166997445747256,
+          "top": [
+            "tcp-congestion-control::000",
+            "tcp-congestion-control::001",
+            "tcp-congestion-control::002"
+          ]
+        },
+        {
+          "id": "q09",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 0.037165998946875334,
+          "top": [
+            "tcp-congestion-control::001",
+            "tcp-congestion-control::002",
+            "tcp-congestion-control::000"
+          ]
+        },
+        {
+          "id": "q10",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 0.04991699825040996,
+          "top": [
+            "tcp-congestion-control::003",
+            "tcp-congestion-control::002",
+            "tcp-congestion-control::000"
+          ]
+        },
+        {
+          "id": "q11",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.8315546295836225,
+          "ms": 0.025999994250014424,
+          "top": [
+            "kubernetes-scheduling::000",
+            "garbage-collection::000",
+            "kubernetes-scheduling::002"
+          ]
+        },
+        {
+          "id": "q12",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 0.03754199860850349,
+          "top": [
+            "kubernetes-scheduling::002",
+            "kubernetes-scheduling::001",
+            "gpu-memory::000"
+          ]
+        },
+        {
+          "id": "q13",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.8772153153380493,
+          "ms": 0.051208997319918126,
+          "top": [
+            "kubernetes-scheduling::003",
+            "kubernetes-scheduling::000",
+            "kubernetes-scheduling::001"
+          ]
+        },
+        {
+          "id": "q14",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 0.0470000013592653,
+          "top": [
+            "prometheus-monitoring::001",
+            "prometheus-monitoring::000",
+            "kubernetes-scheduling::003"
+          ]
+        },
+        {
+          "id": "q15",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.9197207891481876,
+          "ms": 0.02504199801478535,
+          "top": [
+            "prometheus-monitoring::001",
+            "dns-resolution::003",
+            "prometheus-monitoring::002"
+          ]
+        },
+        {
+          "id": "q16",
+          "style": "paraphrase",
+          "recall@1": 0.0,
+          "recall@3": 0.0,
+          "recall@5": 1.0,
+          "mrr@10": 0.2,
+          "ndcg@10": 0.38685280723454163,
+          "ms": 0.060582999140024185,
+          "top": [
+            "prometheus-monitoring::000",
+            "kubernetes-scheduling::000",
+            "raft-consensus::001"
+          ]
+        },
+        {
+          "id": "q17",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.8503449055347546,
+          "ms": 0.03195799945387989,
+          "top": [
+            "prometheus-monitoring::003",
+            "kubernetes-scheduling::000",
+            "prometheus-monitoring::000"
+          ]
+        },
+        {
+          "id": "q18",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.9197207891481876,
+          "ms": 0.03962499613407999,
+          "top": [
+            "container-images::001",
+            "container-images::002",
+            "container-images::000"
+          ]
+        },
+        {
+          "id": "q19",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 0.0424169993493706,
+          "top": [
+            "container-images::002",
+            "container-images::001",
+            "raft-consensus::002"
+          ]
+        },
+        {
+          "id": "q20",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 0.03695799387060106,
+          "top": [
+            "container-images::003",
+            "container-images::002",
+            "container-images::001"
+          ]
+        },
+        {
+          "id": "q21",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 0.05083300493424758,
+          "top": [
+            "tls-handshake::000",
+            "tls-handshake::001",
+            "tcp-congestion-control::003"
+          ]
+        },
+        {
+          "id": "q22",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.9197207891481876,
+          "ms": 0.05291699926601723,
+          "top": [
+            "tls-handshake::001",
+            "raft-consensus::001",
+            "tls-handshake::000"
+          ]
+        },
+        {
+          "id": "q23",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 0.03737500082934275,
+          "top": [
+            "tls-handshake::001",
+            "tls-handshake::002",
+            "kubernetes-scheduling::000"
+          ]
+        },
+        {
+          "id": "q24",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 0.044208005419932306,
+          "top": [
+            "tls-handshake::003",
+            "tls-handshake::002",
+            "tcp-congestion-control::000"
+          ]
+        },
+        {
+          "id": "q25",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.8772153153380493,
+          "ms": 0.034374999813735485,
+          "top": [
+            "gpu-memory::000",
+            "raft-consensus::004",
+            "tcp-congestion-control::000"
+          ]
+        },
+        {
+          "id": "q26",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 0.14845900295767933,
+          "top": [
+            "gpu-memory::002",
+            "gpu-memory::001",
+            "prometheus-monitoring::000"
+          ]
+        },
+        {
+          "id": "q27",
+          "style": "paraphrase",
+          "recall@1": 0.0,
+          "recall@3": 0.0,
+          "recall@5": 1.0,
+          "mrr@10": 0.2,
+          "ndcg@10": 0.45560514958746035,
+          "ms": 0.07816699508111924,
+          "top": [
+            "garbage-collection::000",
+            "garbage-collection::002",
+            "container-images::003"
+          ]
+        },
+        {
+          "id": "q28",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 0.06529100210173056,
+          "top": [
+            "garbage-collection::000",
+            "garbage-collection::001",
+            "bloom-filters::001"
+          ]
+        },
+        {
+          "id": "q29",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 0.053834002756047994,
+          "top": [
+            "garbage-collection::002",
+            "garbage-collection::001",
+            "garbage-collection::000"
+          ]
+        },
+        {
+          "id": "q30",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 0.07300000288523734,
+          "top": [
+            "dns-resolution::002",
+            "dns-resolution::001",
+            "container-images::002"
+          ]
+        },
+        {
+          "id": "q31",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 0.04225000157020986,
+          "top": [
+            "dns-resolution::001",
+            "dns-resolution::002",
+            "kubernetes-scheduling::002"
+          ]
+        },
+        {
+          "id": "q32",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 0.04316600097808987,
+          "top": [
+            "dns-resolution::003",
+            "dns-resolution::002",
+            "gpu-memory::002"
+          ]
+        }
+      ]
+    },
+    "dense": {
+      "summary": {
+        "recall@1": 0.875,
+        "recall@3": 0.96875,
+        "recall@5": 0.96875,
+        "mrr@10": 0.9270833333333334,
+        "ndcg@10": 0.9407630208913713,
+        "ms": 36.14670446904711,
+        "ms_p50": 26.323562498873798
+      },
+      "by_style": {
+        "lexical": {
+          "n": 14,
+          "mrr@10": 0.9642857142857143,
+          "recall@5": 1.0
+        },
+        "paraphrase": {
+          "n": 18,
+          "mrr@10": 0.8981481481481483,
+          "recall@5": 0.9444444444444444
+        }
+      },
+      "per_question": [
+        {
+          "id": "q01",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 29.794542002491653,
+          "top": [
+            "raft-consensus::001",
+            "raft-consensus::000",
+            "raft-consensus::003"
+          ]
+        },
+        {
+          "id": "q02",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 17.84849999967264,
+          "top": [
+            "raft-consensus::002",
+            "raft-consensus::003",
+            "raft-consensus::001"
+          ]
+        },
+        {
+          "id": "q03",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.8315546295836225,
+          "ms": 20.856791001278907,
+          "top": [
+            "raft-consensus::003",
+            "raft-consensus::001",
+            "raft-consensus::000"
+          ]
+        },
+        {
+          "id": "q04",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 27.721332997316495,
+          "top": [
+            "bloom-filters::000",
+            "bloom-filters::001",
+            "bloom-filters::003"
+          ]
+        },
+        {
+          "id": "q05",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 12.246416001289617,
+          "top": [
+            "bloom-filters::002",
+            "bloom-filters::001",
+            "tcp-congestion-control::002"
+          ]
+        },
+        {
+          "id": "q06",
+          "style": "paraphrase",
+          "recall@1": 0.0,
+          "recall@3": 0.0,
+          "recall@5": 0.0,
+          "mrr@10": 0.16666666666666666,
+          "ndcg@10": 0.39564672360221187,
+          "ms": 36.67570799734676,
+          "top": [
+            "bloom-filters::003",
+            "garbage-collection::001",
+            "container-images::000"
+          ]
+        },
+        {
+          "id": "q07",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 16.44562499859603,
+          "top": [
+            "bloom-filters::003",
+            "bloom-filters::002",
+            "gpu-memory::003"
+          ]
+        },
+        {
+          "id": "q08",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 51.20320899732178,
+          "top": [
+            "tcp-congestion-control::000",
+            "tcp-congestion-control::001",
+            "garbage-collection::002"
+          ]
+        },
+        {
+          "id": "q09",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 22.692083002766594,
+          "top": [
+            "tcp-congestion-control::001",
+            "tcp-congestion-control::002",
+            "bloom-filters::001"
+          ]
+        },
+        {
+          "id": "q10",
+          "style": "lexical",
+          "recall@1": 0.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 0.5,
+          "ndcg@10": 0.6934264036172708,
+          "ms": 10.687832997064106,
+          "top": [
+            "tcp-congestion-control::000",
+            "tcp-congestion-control::002",
+            "tcp-congestion-control::003"
+          ]
+        },
+        {
+          "id": "q11",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 63.69762500253273,
+          "top": [
+            "kubernetes-scheduling::001",
+            "kubernetes-scheduling::000",
+            "garbage-collection::000"
+          ]
+        },
+        {
+          "id": "q12",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 78.95683300012024,
+          "top": [
+            "kubernetes-scheduling::001",
+            "kubernetes-scheduling::002",
+            "gpu-memory::000"
+          ]
+        },
+        {
+          "id": "q13",
+          "style": "paraphrase",
+          "recall@1": 0.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 0.5,
+          "ndcg@10": 0.6509209298071326,
+          "ms": 24.9257920004311,
+          "top": [
+            "kubernetes-scheduling::001",
+            "kubernetes-scheduling::002",
+            "kubernetes-scheduling::000"
+          ]
+        },
+        {
+          "id": "q14",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 23.571791003632825,
+          "top": [
+            "prometheus-monitoring::001",
+            "prometheus-monitoring::000",
+            "prometheus-monitoring::002"
+          ]
+        },
+        {
+          "id": "q15",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 38.31158400134882,
+          "top": [
+            "prometheus-monitoring::001",
+            "prometheus-monitoring::002",
+            "garbage-collection::000"
+          ]
+        },
+        {
+          "id": "q16",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 46.150959002261516,
+          "top": [
+            "prometheus-monitoring::002",
+            "prometheus-monitoring::001",
+            "prometheus-monitoring::000"
+          ]
+        },
+        {
+          "id": "q17",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.9197207891481876,
+          "ms": 53.067708999151364,
+          "top": [
+            "prometheus-monitoring::003",
+            "tcp-congestion-control::001",
+            "prometheus-monitoring::002"
+          ]
+        },
+        {
+          "id": "q18",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 19.962124999437947,
+          "top": [
+            "container-images::001",
+            "container-images::000",
+            "container-images::002"
+          ]
+        },
+        {
+          "id": "q19",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 15.133332999539562,
+          "top": [
+            "container-images::001",
+            "container-images::002",
+            "container-images::000"
+          ]
+        },
+        {
+          "id": "q20",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 63.98395799624268,
+          "top": [
+            "container-images::003",
+            "container-images::002",
+            "container-images::001"
+          ]
+        },
+        {
+          "id": "q21",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 84.72754200192867,
+          "top": [
+            "tls-handshake::000",
+            "tls-handshake::001",
+            "tls-handshake::002"
+          ]
+        },
+        {
+          "id": "q22",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 29.87662499799626,
+          "top": [
+            "tls-handshake::001",
+            "tls-handshake::000",
+            "dns-resolution::003"
+          ]
+        },
+        {
+          "id": "q23",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 21.109959001478273,
+          "top": [
+            "tls-handshake::001",
+            "tls-handshake::002",
+            "tls-handshake::000"
+          ]
+        },
+        {
+          "id": "q24",
+          "style": "paraphrase",
+          "recall@1": 0.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 0.5,
+          "ndcg@10": 0.6934264036172708,
+          "ms": 29.406207999272738,
+          "top": [
+            "tcp-congestion-control::000",
+            "tls-handshake::003",
+            "tls-handshake::002"
+          ]
+        },
+        {
+          "id": "q25",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 19.488208999973722,
+          "top": [
+            "gpu-memory::000",
+            "gpu-memory::001",
+            "gpu-memory::002"
+          ]
+        },
+        {
+          "id": "q26",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 73.64054200297687,
+          "top": [
+            "gpu-memory::002",
+            "gpu-memory::001",
+            "gpu-memory::000"
+          ]
+        },
+        {
+          "id": "q27",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 16.309584003465716,
+          "top": [
+            "gpu-memory::003",
+            "gpu-memory::002",
+            "gpu-memory::000"
+          ]
+        },
+        {
+          "id": "q28",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 15.762625000206754,
+          "top": [
+            "garbage-collection::001",
+            "garbage-collection::000",
+            "garbage-collection::002"
+          ]
+        },
+        {
+          "id": "q29",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 12.9675420030253,
+          "top": [
+            "garbage-collection::002",
+            "garbage-collection::001",
+            "garbage-collection::000"
+          ]
+        },
+        {
+          "id": "q30",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 125.92425000184448,
+          "top": [
+            "dns-resolution::002",
+            "bloom-filters::003",
+            "raft-consensus::003"
+          ]
+        },
+        {
+          "id": "q31",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.9197207891481876,
+          "ms": 30.00245799921686,
+          "top": [
+            "dns-resolution::001",
+            "dns-resolution::000",
+            "dns-resolution::002"
+          ]
+        },
+        {
+          "id": "q32",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 23.54524999827845,
+          "top": [
+            "dns-resolution::003",
+            "dns-resolution::002",
+            "dns-resolution::000"
+          ]
+        }
+      ]
+    },
+    "hybrid": {
+      "summary": {
+        "recall@1": 0.90625,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr@10": 0.9479166666666666,
+        "ndcg@10": 0.928746756481747,
+        "ms": 34.79628643731303,
+        "ms_p50": 22.707395502948202
+      },
+      "by_style": {
+        "lexical": {
+          "n": 14,
+          "mrr@10": 1.0,
+          "recall@5": 1.0
+        },
+        "paraphrase": {
+          "n": 18,
+          "mrr@10": 0.9074074074074073,
+          "recall@5": 1.0
+        }
+      },
+      "per_question": [
+        {
+          "id": "q01",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 29.322458001843188,
+          "top": [
+            "raft-consensus::001",
+            "raft-consensus::000",
+            "raft-consensus::003"
+          ]
+        },
+        {
+          "id": "q02",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 18.45974999741884,
+          "top": [
+            "raft-consensus::002",
+            "raft-consensus::001",
+            "raft-consensus::003"
+          ]
+        },
+        {
+          "id": "q03",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.6131471927654584,
+          "ms": 40.84245899866801,
+          "top": [
+            "raft-consensus::003",
+            "raft-consensus::000",
+            "raft-consensus::001"
+          ]
+        },
+        {
+          "id": "q04",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 63.0719999971916,
+          "top": [
+            "bloom-filters::000",
+            "bloom-filters::001",
+            "bloom-filters::002"
+          ]
+        },
+        {
+          "id": "q05",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 19.59754199924646,
+          "top": [
+            "bloom-filters::002",
+            "bloom-filters::001",
+            "bloom-filters::000"
+          ]
+        },
+        {
+          "id": "q06",
+          "style": "paraphrase",
+          "recall@1": 0.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 0.3333333333333333,
+          "ndcg@10": 0.3065735963827292,
+          "ms": 15.242459005094133,
+          "top": [
+            "raft-consensus::003",
+            "container-images::000",
+            "bloom-filters::000"
+          ]
+        },
+        {
+          "id": "q07",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 142.2948749968782,
+          "top": [
+            "bloom-filters::003",
+            "bloom-filters::002",
+            "gpu-memory::001"
+          ]
+        },
+        {
+          "id": "q08",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 26.302416998078115,
+          "top": [
+            "tcp-congestion-control::000",
+            "tcp-congestion-control::001",
+            "gpu-memory::003"
+          ]
+        },
+        {
+          "id": "q09",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 24.487082999257836,
+          "top": [
+            "tcp-congestion-control::001",
+            "tcp-congestion-control::002",
+            "tcp-congestion-control::000"
+          ]
+        },
+        {
+          "id": "q10",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.9197207891481876,
+          "ms": 26.404541997180786,
+          "top": [
+            "tcp-congestion-control::003",
+            "tcp-congestion-control::000",
+            "tcp-congestion-control::002"
+          ]
+        },
+        {
+          "id": "q11",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.9197207891481876,
+          "ms": 22.264166000240948,
+          "top": [
+            "kubernetes-scheduling::000",
+            "garbage-collection::000",
+            "kubernetes-scheduling::001"
+          ]
+        },
+        {
+          "id": "q12",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 23.877291998360306,
+          "top": [
+            "kubernetes-scheduling::002",
+            "kubernetes-scheduling::001",
+            "gpu-memory::000"
+          ]
+        },
+        {
+          "id": "q13",
+          "style": "paraphrase",
+          "recall@1": 0.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 0.5,
+          "ndcg@10": 0.6509209298071326,
+          "ms": 19.192375002603512,
+          "top": [
+            "kubernetes-scheduling::001",
+            "kubernetes-scheduling::003",
+            "kubernetes-scheduling::000"
+          ]
+        },
+        {
+          "id": "q14",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 20.851124994806014,
+          "top": [
+            "prometheus-monitoring::001",
+            "prometheus-monitoring::000",
+            "gpu-memory::003"
+          ]
+        },
+        {
+          "id": "q15",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 23.27983300347114,
+          "top": [
+            "prometheus-monitoring::001",
+            "prometheus-monitoring::002",
+            "dns-resolution::003"
+          ]
+        },
+        {
+          "id": "q16",
+          "style": "paraphrase",
+          "recall@1": 0.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 0.5,
+          "ndcg@10": 0.6309297535714575,
+          "ms": 19.34025000082329,
+          "top": [
+            "prometheus-monitoring::000",
+            "prometheus-monitoring::002",
+            "prometheus-monitoring::001"
+          ]
+        },
+        {
+          "id": "q17",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.9197207891481876,
+          "ms": 15.78033399709966,
+          "top": [
+            "prometheus-monitoring::003",
+            "prometheus-monitoring::000",
+            "prometheus-monitoring::002"
+          ]
+        },
+        {
+          "id": "q18",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.9197207891481876,
+          "ms": 16.733582997403573,
+          "top": [
+            "container-images::001",
+            "container-images::002",
+            "container-images::000"
+          ]
+        },
+        {
+          "id": "q19",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 115.67674999969313,
+          "top": [
+            "container-images::002",
+            "container-images::001",
+            "container-images::003"
+          ]
+        },
+        {
+          "id": "q20",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 25.98295800271444,
+          "top": [
+            "container-images::003",
+            "container-images::002",
+            "container-images::001"
+          ]
+        },
+        {
+          "id": "q21",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 22.445583002991043,
+          "top": [
+            "tls-handshake::000",
+            "tls-handshake::001",
+            "tls-handshake::003"
+          ]
+        },
+        {
+          "id": "q22",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 21.99599999585189,
+          "top": [
+            "tls-handshake::001",
+            "tls-handshake::000",
+            "raft-consensus::001"
+          ]
+        },
+        {
+          "id": "q23",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 19.071916001848876,
+          "top": [
+            "tls-handshake::001",
+            "tls-handshake::002",
+            "tls-handshake::000"
+          ]
+        },
+        {
+          "id": "q24",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.9197207891481876,
+          "ms": 62.554167001508176,
+          "top": [
+            "tls-handshake::003",
+            "tcp-congestion-control::000",
+            "tls-handshake::002"
+          ]
+        },
+        {
+          "id": "q25",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 44.22829199756961,
+          "top": [
+            "gpu-memory::000",
+            "gpu-memory::001",
+            "kubernetes-scheduling::001"
+          ]
+        },
+        {
+          "id": "q26",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 15.176916997006629,
+          "top": [
+            "gpu-memory::002",
+            "gpu-memory::001",
+            "gpu-memory::000"
+          ]
+        },
+        {
+          "id": "q27",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.9197207891481876,
+          "ms": 18.204583000624552,
+          "top": [
+            "gpu-memory::003",
+            "garbage-collection::002",
+            "gpu-memory::002"
+          ]
+        },
+        {
+          "id": "q28",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 10.925917005806696,
+          "top": [
+            "garbage-collection::000",
+            "garbage-collection::001",
+            "bloom-filters::001"
+          ]
+        },
+        {
+          "id": "q29",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 71.01966600021115,
+          "top": [
+            "garbage-collection::002",
+            "garbage-collection::001",
+            "garbage-collection::000"
+          ]
+        },
+        {
+          "id": "q30",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 74.0395409957273,
+          "top": [
+            "dns-resolution::002",
+            "dns-resolution::001",
+            "raft-consensus::004"
+          ]
+        },
+        {
+          "id": "q31",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 22.96920800290536,
+          "top": [
+            "dns-resolution::001",
+            "dns-resolution::002",
+            "dns-resolution::000"
+          ]
+        },
+        {
+          "id": "q32",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 21.845125003892463,
+          "top": [
+            "dns-resolution::003",
+            "dns-resolution::002",
+            "dns-resolution::000"
+          ]
+        }
+      ]
+    },
+    "hybrid_rerank": {
+      "summary": {
+        "recall@1": 0.9375,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr@10": 0.96875,
+        "ndcg@10": 0.9514667284044253,
+        "ms": 391.067083375674,
+        "ms_p50": 412.6781460036
+      },
+      "by_style": {
+        "lexical": {
+          "n": 14,
+          "mrr@10": 1.0,
+          "recall@5": 1.0
+        },
+        "paraphrase": {
+          "n": 18,
+          "mrr@10": 0.9444444444444444,
+          "recall@5": 1.0
+        }
+      },
+      "per_question": [
+        {
+          "id": "q01",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 332.8325420006877,
+          "top": [
+            "raft-consensus::001",
+            "raft-consensus::000",
+            "raft-consensus::003"
+          ]
+        },
+        {
+          "id": "q02",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.9674679834891693,
+          "ms": 461.00562500214437,
+          "top": [
+            "raft-consensus::002",
+            "raft-consensus::003",
+            "raft-consensus::000"
+          ]
+        },
+        {
+          "id": "q03",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.7903864795495061,
+          "ms": 429.59849999897415,
+          "top": [
+            "raft-consensus::003",
+            "raft-consensus::000",
+            "raft-consensus::001"
+          ]
+        },
+        {
+          "id": "q04",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 414.1787090047728,
+          "top": [
+            "bloom-filters::000",
+            "bloom-filters::001",
+            "bloom-filters::002"
+          ]
+        },
+        {
+          "id": "q05",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 407.24504200625233,
+          "top": [
+            "bloom-filters::002",
+            "bloom-filters::001",
+            "bloom-filters::000"
+          ]
+        },
+        {
+          "id": "q06",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.8503449055347546,
+          "ms": 455.7702500023879,
+          "top": [
+            "bloom-filters::001",
+            "container-images::001",
+            "raft-consensus::003"
+          ]
+        },
+        {
+          "id": "q07",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 435.7110420023673,
+          "top": [
+            "bloom-filters::003",
+            "bloom-filters::002",
+            "tcp-congestion-control::002"
+          ]
+        },
+        {
+          "id": "q08",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 436.212542001158,
+          "top": [
+            "tcp-congestion-control::001",
+            "tcp-congestion-control::000",
+            "tcp-congestion-control::002"
+          ]
+        },
+        {
+          "id": "q09",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 317.72712499514455,
+          "top": [
+            "tcp-congestion-control::001",
+            "tcp-congestion-control::002",
+            "tcp-congestion-control::000"
+          ]
+        },
+        {
+          "id": "q10",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 385.9011669992469,
+          "top": [
+            "tcp-congestion-control::003",
+            "tcp-congestion-control::002",
+            "tcp-congestion-control::001"
+          ]
+        },
+        {
+          "id": "q11",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 327.7209169973503,
+          "top": [
+            "kubernetes-scheduling::001",
+            "kubernetes-scheduling::000",
+            "kubernetes-scheduling::002"
+          ]
+        },
+        {
+          "id": "q12",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 413.2429170058458,
+          "top": [
+            "kubernetes-scheduling::002",
+            "kubernetes-scheduling::001",
+            "gpu-memory::000"
+          ]
+        },
+        {
+          "id": "q13",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.8772153153380493,
+          "ms": 420.1071249990491,
+          "top": [
+            "kubernetes-scheduling::003",
+            "kubernetes-scheduling::000",
+            "kubernetes-scheduling::001"
+          ]
+        },
+        {
+          "id": "q14",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 290.34241599583765,
+          "top": [
+            "prometheus-monitoring::001",
+            "prometheus-monitoring::000",
+            "kubernetes-scheduling::003"
+          ]
+        },
+        {
+          "id": "q15",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 455.98966700345045,
+          "top": [
+            "prometheus-monitoring::001",
+            "prometheus-monitoring::002",
+            "container-images::003"
+          ]
+        },
+        {
+          "id": "q16",
+          "style": "paraphrase",
+          "recall@1": 0.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 0.5,
+          "ndcg@10": 0.6309297535714575,
+          "ms": 443.4110420042998,
+          "top": [
+            "prometheus-monitoring::000",
+            "prometheus-monitoring::002",
+            "prometheus-monitoring::001"
+          ]
+        },
+        {
+          "id": "q17",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.9197207891481876,
+          "ms": 310.3333749968442,
+          "top": [
+            "prometheus-monitoring::003",
+            "prometheus-monitoring::000",
+            "prometheus-monitoring::002"
+          ]
+        },
+        {
+          "id": "q18",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.9197207891481876,
+          "ms": 431.58533300447743,
+          "top": [
+            "container-images::001",
+            "container-images::002",
+            "container-images::000"
+          ]
+        },
+        {
+          "id": "q19",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 497.5940000003902,
+          "top": [
+            "container-images::002",
+            "container-images::001",
+            "raft-consensus::002"
+          ]
+        },
+        {
+          "id": "q20",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 495.5944170069415,
+          "top": [
+            "container-images::003",
+            "container-images::002",
+            "container-images::001"
+          ]
+        },
+        {
+          "id": "q21",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 412.11337500135414,
+          "top": [
+            "tls-handshake::001",
+            "tls-handshake::000",
+            "tls-handshake::003"
+          ]
+        },
+        {
+          "id": "q22",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 0.7977228895450266,
+          "ms": 295.8032500027912,
+          "top": [
+            "tls-handshake::001",
+            "dns-resolution::002",
+            "dns-resolution::003"
+          ]
+        },
+        {
+          "id": "q23",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 467.5787499945727,
+          "top": [
+            "tls-handshake::002",
+            "tls-handshake::001",
+            "tls-handshake::000"
+          ]
+        },
+        {
+          "id": "q24",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 519.5348330016714,
+          "top": [
+            "tls-handshake::003",
+            "tls-handshake::002",
+            "tcp-congestion-control::000"
+          ]
+        },
+        {
+          "id": "q25",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 465.7207499985816,
+          "top": [
+            "gpu-memory::000",
+            "gpu-memory::001",
+            "gpu-memory::002"
+          ]
+        },
+        {
+          "id": "q26",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 324.2742919974262,
+          "top": [
+            "gpu-memory::002",
+            "gpu-memory::001",
+            "gpu-memory::000"
+          ]
+        },
+        {
+          "id": "q27",
+          "style": "paraphrase",
+          "recall@1": 0.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 0.5,
+          "ndcg@10": 0.6934264036172708,
+          "ms": 307.37308300012955,
+          "top": [
+            "prometheus-monitoring::001",
+            "gpu-memory::003",
+            "gpu-memory::002"
+          ]
+        },
+        {
+          "id": "q28",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 331.2961659976281,
+          "top": [
+            "garbage-collection::000",
+            "garbage-collection::001",
+            "bloom-filters::001"
+          ]
+        },
+        {
+          "id": "q29",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 288.24512499704724,
+          "top": [
+            "garbage-collection::002",
+            "garbage-collection::001",
+            "garbage-collection::000"
+          ]
+        },
+        {
+          "id": "q30",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 309.1028330018162,
+          "top": [
+            "dns-resolution::002",
+            "dns-resolution::001",
+            "raft-consensus::003"
+          ]
+        },
+        {
+          "id": "q31",
+          "style": "paraphrase",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 353.816791997815,
+          "top": [
+            "dns-resolution::001",
+            "dns-resolution::002",
+            "prometheus-monitoring::001"
+          ]
+        },
+        {
+          "id": "q32",
+          "style": "lexical",
+          "recall@1": 1.0,
+          "recall@3": 1.0,
+          "recall@5": 1.0,
+          "mrr@10": 1.0,
+          "ndcg@10": 1.0,
+          "ms": 277.1836660031113,
+          "top": [
+            "dns-resolution::003",
+            "dns-resolution::002",
+            "dns-resolution::000"
+          ]
+        }
+      ]
+    }
+  },
+  "chunk_config": {
+    "strategy": "fixed",
+    "size": 120,
+    "overlap": 30
+  },
+  "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "rerank_model": "cross-encoder/ms-marco-MiniLM-L6-v2"
+}
