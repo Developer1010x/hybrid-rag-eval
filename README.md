@@ -21,7 +21,7 @@ technique actually helps.
 
 No LangChain, no LlamaIndex, no vector DB. The whole package is about 1,050 lines of
 Python, docstrings included, that you can read in one sitting. [EXPLAINED.md](EXPLAINED.md) is a teaching walkthrough
-covering the math, a tour of each file, the trade-offs, and interview questions.
+covering the maths, a tour of each file, the trade-offs, and interview questions.
 
 ## Quickstart
 
@@ -140,7 +140,7 @@ only. A BM25 p50 of "0.0" means under 0.05 ms on this tiny index.
   question equals about 3 points of recall@1. Most differences above are one or two
   questions, which is within noise. This benchmark is a **regression test and a
   teaching tool**, not evidence of how these methods rank on real data.
-* **The pattern does match the theory.** BM25 and dense tie or win on lexical questions;
+* **The pattern does match the theory.** On lexical questions BM25 is never beaten;
   on paraphrased questions BM25 has the lowest MRR with both chunking strategies, hybrid
   beats both single retrievers, and the cross-encoder lifts paraphrase MRR the most (0.923 to 1.000
   with structured chunks).
@@ -177,12 +177,13 @@ src/hybrid_rag_eval/
 data/corpus/       10 original Markdown documents (written for this project)
 data/eval/         questions.jsonl: 32 questions with gold doc#section labels
 results/           output of `make eval` (results.md + per-question JSON)
+docs/              requirements and design
 tests/             pytest: chunker, BM25, RRF, metrics, index, eval data, fallback
 ```
 
 ## Limitations (honest list)
 
-* **LLM generation was not exercised end-to-end on the machine that produced these
+* **LLM generation was not exercised end to end on the machine that produced these
   results.** The `llama3.2:3b` model listed by the local Ollama install was missing its
   weights file, so the server answered `HTTP 400 "does not support chat"`. The code
   handled that as designed: `--llm auto` fell back to extractive answers and printed the
@@ -202,11 +203,17 @@ tests/             pytest: chunker, BM25, RRF, metrics, index, eval data, fallba
 * **Scale.** Exact brute-force vector search and a pure-Python BM25 are fine for
   thousands of chunks, not millions (see EXPLAINED.md §5). Ingest rebuilds the whole
   index; there are no incremental updates.
-* **Tokenizer.** English-only, with a crude plural-folding rule instead of a real
+* **Tokeniser.** English-only, with a crude plural-folding rule instead of a real
   stemmer.
 * **Ollama embeddings are not supported.** No Ollama embedding model was installed, so
   only sentence-transformers embedding models are wired up (`--embed-model` accepts any
   sentence-transformers model id).
+
+## Documentation
+
+- [Requirements](docs/REQUIREMENTS.md)
+- [Design](docs/DESIGN.md)
+- [Explained](EXPLAINED.md)
 
 ## Dependencies
 
@@ -217,7 +224,7 @@ no Python dependency.
 Models (both Apache-2.0, downloaded from the Hugging Face Hub on first use):
 `sentence-transformers/all-MiniLM-L6-v2`, `cross-encoder/ms-marco-MiniLM-L6-v2`.
 
-## License
+## Licence
 
 MIT (see [LICENSE](LICENSE)). The bundled corpus and questions are original to this
-repository and covered by the same license.
+repository and covered by the same licence.

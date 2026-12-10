@@ -112,7 +112,7 @@ for an LLM answer.
 
 ---
 
-## 3. The math
+## 3. The maths
 
 ### 3.1 BM25
 
@@ -289,7 +289,7 @@ recall@k on a labelled set for a few sizes, which is exactly what `hrag eval` is
 Separately for each stage. Retrieval: recall@k, MRR and nDCG against labelled
 question → passage pairs. Generation: faithfulness (is every claim supported by the
 cited context?), answer correctness against a reference, and citation validity. Then
-end-to-end on real user questions. Start with retrieval: if recall@k is low, no prompt
+end to end on real user questions. Start with retrieval: if recall@k is low, no prompt
 engineering will fix the answers.
 
 **6. What do recall@k, MRR and nDCG each tell you?**
