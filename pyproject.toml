@@ -8,6 +8,7 @@ requires-python = ">=3.12"
 dependencies = [
     "numpy>=2.5.5",
     "sentence-transformers>=6.3.0",
+    "torch>=2.4",
 ]
 
 [project.scripts]
@@ -22,6 +23,15 @@ dev = [
     "pytest>=9.2.0",
     "ruff>=0.17.6",
 ]
+
+# CPU-only torch wheels on Linux (CI); macOS uses the default PyPI wheel.
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
 
 [tool.ruff]
 line-length = 110
